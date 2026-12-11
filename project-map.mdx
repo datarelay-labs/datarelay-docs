@@ -7,60 +7,24 @@ description: "See how DataRelay Labs products relate and what each one is respon
 
 ## How the projects fit together
 
-```mermaid
-flowchart TD
-    P[datarelay.run\nDataRelay Labs Portal]
+Four independent products address four complementary responsibilities. Each maintains its own runtime, documentation, release and licensing policy.
 
-    L[DataRelay Link\nSecure connectivity]
-    C[DataRelay Control\nEnterprise data control]
-    G[DataRelay Grant\nHuman approval layer]
-    E[Engineering System\nShared engineering lifecycle]
+<img src="/images/portfolio/four-layers-en.svg" alt="Link: network and system; Reach: application; Control: data; Grant: human layer" width="1000" height="610" />
 
-    RA[Remote Access\nOutside → approved internal Remote Service]
-    IA[Internet Access\nManaged source → approved Internet destination]
-    AI[AI Access\nVerified AI Identity → approved permissions]
+The layers describe product responsibilities, not technical dependencies or implemented integrations.
 
-    ST[Streams\nCollect and track source progress]
-    RT[Routes\nTransform / Protect / Policy]
-    DS[Destinations\nDeliver where needed]
-
-    REQ[Requested action]
-    DEC[Explicit human decision]
-    EXE[Controlled execution]
-
-    P --> L
-    P --> REACH[DataRelay Reach\nWeb / RDP / GUI / API]
-    P --> C
-    P --> G
-    P --> E
-
-    L --> RA
-    L --> IA
-    L --> AI
-    C --> ST --> RT --> DS
-    G --> REQ --> DEC --> EXE
-
-    G -. optional approval gate .-> L
-    G -. optional approval gate .-> C
-    G -. API integration .-> EXT[External systems]
-
-    E -. engineering lifecycle .-> L
-    E -. engineering lifecycle .-> C
-    E -. engineering lifecycle .-> G
-    E -. engineering lifecycle .-> REACH
-```
 
 This is a **family of independent products, not one bundled platform**. The portal helps users find the right product; using one product does not require the others.
 
-DataRelay Grant has a different role from Link and Control: it provides an **optional shared approval step**. Link, Control, or an external system can call Grant when an action needs a human decision before execution, while the system that requested the action remains responsible for carrying it out.
+DataRelay Grant has a different role from Link and Control: it is intended to provide an **optional shared approval step**. In the planned model, Link, Control, Reach, or an external system could request a decision from Grant when an action needs a human decision before execution, while the system that requested the action remains responsible for carrying it out.
 
 ## Current project directory
 
 | Product | Primary purpose | Product site / repository |
 | --- | --- | --- |
 | **DataRelay Link** | Secure connectivity for isolated/restricted networks through Remote Access, Internet Access, and AI Access | [link.datarelay.run](https://link.datarelay.run/) |
-| **DataRelay Control** | Enterprise data collection, route processing, governance, protection, and multi-destination delivery | [control.datarelay.run](https://control.datarelay.run/) |
 | **DataRelay Reach** | AI application access and original evidence (development preview) | [reach.datarelay.run](https://reach.datarelay.run/) |
+| **DataRelay Control** | Enterprise data collection, route processing, governance, protection, and multi-destination delivery | [control.datarelay.run](https://control.datarelay.run/) |
 | **DataRelay Grant** | Coming-soon human approval and execution-control layer based on US 12,056,667 B1 and KR 10-2567118 B1 | [grant.datarelay.run](https://grant.datarelay.run/) |
 
 ## Shared engineering foundation
@@ -69,7 +33,7 @@ DataRelay Grant has a different role from Link and Control: it provides an **opt
   The products run independently, while the Engineering System provides one shared process for design, implementation handoff, testing, PR/CI verification, releases, operations, and continuing work across sessions. This site explains that process; the rules themselves live in [datarelay-labs/engineering-system](https://github.com/datarelay-labs/engineering-system).
 </Card>
 
-The Engineering System is **not another product runtime** and does not create a runtime dependency between Link, Control, and Grant.
+The Engineering System is **not another product runtime** and does not create a runtime dependency between Link, Reach, Control, and Grant.
 
 ## Product boundaries
 
@@ -83,7 +47,7 @@ The Engineering System is **not another product runtime** and does not create a 
   </Accordion>
 
   <Accordion title="DataRelay Grant is an approval layer, not the execution runtime">
-    Grant is intended to decide whether a requested action may proceed after explicit human approval. The actual approved action remains the responsibility of Link, Control, or the external system that performs it.
+    Grant is intended to decide whether a requested action may proceed after explicit human approval. The actual approved action remains the responsibility of Link, Reach, Control, or the external system that performs it.
   </Accordion>
 
   <Accordion title="Grant integration is optional">

@@ -5,12 +5,33 @@ description: "DataRelay Labs 프로젝트와 제품 문서의 통합 포털입�
 
 <div className="dr-showcase">
   <div className="dr-hero-kicker">DATARELAY LABS / 제품군</div>
-  <div className="dr-intro">사람과 AI가 필요한 시스템에 접근할 수 있도록.</div>
+  <div className="dr-intro">네 가지 계층, 하나의 비전.</div>
   <p className="dr-lede">제한망 연결, 실제 애플리케이션 업무, 데이터 전달, 중요 작업의 사람 승인. 서로 다른 역할을 담당하는 네 가지 독립 제품입니다.</p>
   <div className="dr-actions"><a className="dr-action dr-action-primary" href="/ko/projects">제품 비교</a><a className="dr-action" href="/ko/choose-project">문제별 선택</a></div>
-  <div className="dr-visual"><img src="/images/showcase/workflow-ko.svg" alt="제품의 주요 접근 경로 개념도" width="1000" height="404" /></div>
-  <p className="dr-caption">개념도 · 실제 제품 화면이나 실행 결과가 아닙니다. 애니메이션은 몇 초 후 멈춥니다.</p>
+  <div className="dr-visual"><img src="/images/portfolio/four-layers-ko.svg" alt="Link: 네트워크 및 시스템, Reach: 애플리케이션, Control: 데이터, Grant: 휴먼 계층" width="1000" height="610" /></div>
+  <p className="dr-caption">네 가지 상호 보완적 책임 영역이며 런타임 의존 구조가 아닙니다.</p>
 </div>
+
+## DataRelay 포트폴리오 — 네 가지 계층
+
+네 가지 책임 영역을 담당하는 독립 제품군입니다. 각 제품은 자체 런타임, 문서, 출시 및 라이선스 정책을 유지합니다.
+
+계층은 제품의 책임을 설명하는 마케팅 모델이며 기술적 종속 구조나 구현된 통합을 뜻하지 않습니다.
+
+<CardGroup cols={2}>
+  <Card title="DataRelay Link — Connect" icon="network-wired" href="https://link.datarelay.run/ko">
+    **네트워크 및 시스템 계층**. 구성된 서비스 연결, 외부 접근 통제 및 명시적으로 허용된 호스트 작업을 지원합니다.
+  </Card>
+  <Card title="DataRelay Reach — Interact" icon="globe" href="https://reach.datarelay.run/ko">
+    **애플리케이션 계층**. 승인된 웹 애플리케이션 관찰 및 원본 증적 수집. RDP 인수 및 선택적 Native API는 개발·검증 단계입니다. 개발 프리뷰.
+  </Card>
+  <Card title="DataRelay Control — Control" icon="database" href="https://control.datarelay.run/ko">
+    **데이터 계층**. 한 번 수집하고 Route별 변환·보호·정책을 적용하여 하나 또는 여러 목적지에 전달합니다.
+  </Card>
+  <Card title="DataRelay Grant — Decide" icon="user-check" href="https://grant.datarelay.run/ko">
+    **휴먼 계층**. 작업 실행 전 명시적인 사람의 결정을 요청합니다. 출시 준비 중이며 연동은 계획 단계입니다.
+  </Card>
+</CardGroup>
 
 ## 업무 사례로 알아보는 제품별 차이
 
@@ -60,44 +81,68 @@ description: "DataRelay Labs 프로젝트와 제품 문서의 통합 포털입�
 
   [자세히 보기](https://reach.datarelay.run/ko/browser)
 </Tab>
-<Tab title="데이터 / 승인">
+<Tab title="데이터 제어">
   <div className="dr-session">
     <div className="dr-session-label">사용 예시 · 시뮬레이션</div>
-    <div className="dr-request"><p>이벤트를 전달하거나 작업 전에 승인받고 싶어.</p></div>
+    <div className="dr-request"><p>여러 목적지에 이벤트를 전달하고 목적지별 민감정보 보호 정책을 적용하고 싶어.</p></div>
     <div className="dr-preview">
-      <div className="dr-preview-bar"><span className="dr-window-dots">● ● ●</span><span>독립 제품</span><span className="dr-preview-tag">개념</span></div>
+      <div className="dr-preview-bar"><span className="dr-window-dots">● ● ●</span><span>데이터 흐름</span><span className="dr-preview-tag">DEMO</span></div>
       <div className="dr-preview-body">
-        <div className="dr-preview-main"><div className="dr-preview-line">Control: 이벤트 → Route</div><div className="dr-preview-line dr-preview-secondary">요청 → 사람 결정</div></div>
-        <div className="dr-preview-meta"><span>Grant</span><strong>의존성</strong><span>필수 의존성 없음</span></div>
+        <div className="dr-preview-main"><div className="dr-preview-line">Source → Stream</div><div className="dr-preview-line dr-preview-secondary">Route별 Transform / Protection</div></div>
+        <div className="dr-preview-meta"><span>Destination별 전달 결과</span><strong>Control</strong><span>전달 결과 확인</span></div>
       </div>
     </div>
     <div className="dr-stage-grid">
-      <div className="dr-stage"><strong>01</strong><span>Control 또는 Grant 선택</span></div>
-      <div className="dr-stage"><strong>02</strong><span>관련 정책 구성</span></div>
-      <div className="dr-stage"><strong>03</strong><span>데이터 전달 또는 결정 요청</span></div>
+      <div className="dr-stage"><strong>01</strong><span>Stream 구성</span></div>
+      <div className="dr-stage"><strong>02</strong><span>Route 정책 적용</span></div>
+      <div className="dr-stage"><strong>03</strong><span>전달 결과 확인</span></div>
     </div>
-    <div className="dr-result"><p>독립적인 제품 역할이며 Grant는 준비 중입니다. 통합 완료를 의미하지 않습니다.</p></div>
+    <div className="dr-result"><p>예상 결과: 목적지별 데이터 전달 및 기록.</p></div>
   </div>
 
-  [자세히 보기](/ko/project-map)
+  [자세히 보기](https://control.datarelay.run/ko/use-cases/multi-destination)
+</Tab>
+<Tab title="휴먼 승인">
+  <div className="dr-session">
+    <div className="dr-session-label">사용 예시 · 시뮬레이션</div>
+    <div className="dr-request"><p>중요한 작업을 실행하기 전에 담당자의 승인을 받고 싶어.</p></div>
+    <div className="dr-preview">
+      <div className="dr-preview-bar"><span className="dr-window-dots">● ● ●</span><span>승인 요청</span><span className="dr-preview-tag">DEMO</span></div>
+      <div className="dr-preview-body">
+        <div className="dr-preview-main"><div className="dr-preview-line">Request → Approver</div><div className="dr-preview-line dr-preview-secondary">Approve / Pending / Deny</div></div>
+        <div className="dr-preview-meta"><span>실행 조건</span><strong>Grant</strong><span>승인된 경우에만 계속</span></div>
+      </div>
+    </div>
+    <div className="dr-stage-grid">
+      <div className="dr-stage"><strong>01</strong><span>승인 요청 생성</span></div>
+      <div className="dr-stage"><strong>02</strong><span>사람의 결정</span></div>
+      <div className="dr-stage"><strong>03</strong><span>승인된 경우에만 계속</span></div>
+    </div>
+    <div className="dr-result"><p>목표 결과: 명시적 승인에 따른 실행 판단. 출시 준비 중이며 연동은 계획 단계입니다.</p></div>
+  </div>
+
+  [자세히 보기](https://grant.datarelay.run/ko)
 </Tab>
 </Tabs>
 </div>
 
-## 이렇게 사용합니다
+## 네 가지 상호 보완적인 역할
+
+필요한 역할을 선택하세요. 네 제품을 순차적으로 구축해야 하는 것은 아닙니다.
 
 <Steps>
 <Step title="연결">Link는 네트워크와 관리 호스트 접근을 담당.</Step>
 <Step title="상호작용">Reach는 애플리케이션과 GUI 업무에 집중.</Step>
-<Step title="전달 또는 승인">Control은 데이터, Grant는 사람 승인에 집중.</Step>
+<Step title="제어">Control은 데이터를 처리·보호·전달합니다.</Step>
+<Step title="결정">Grant는 작업 실행 전 명시적인 사람의 승인을 목표로 합니다.</Step>
 </Steps>
 
 <div className="dr-family-strip" aria-label="DataRelay 제품군">
   <span className="dr-family-current">DataRelay</span>
   <a href="https://link.datarelay.run/ko">Link</a>
+  <a href="https://reach.datarelay.run/ko">Reach</a>
   <a href="https://control.datarelay.run/ko">Control</a>
   <a href="https://grant.datarelay.run/ko">Grant</a>
-  <a href="https://reach.datarelay.run/ko">Reach</a>
   <a href="https://engineering.datarelay.run/ko">Engineering</a>
 </div>
 
@@ -125,22 +170,9 @@ description: "DataRelay Labs 프로젝트와 제품 문서의 통합 포털입�
   </Card>
 </CardGroup>
 
-## 현재 제품
+## 제품 선택과 개발 상태
 
-<CardGroup cols={2}>
-  <Card title="DataRelay Link" icon="link" href="https://link.datarelay.run/">
-    폐쇄망·제한망을 위한 경량 보안 연결 제품입니다. 승인된 내부 Remote Service로의 원격 접속, 승인된 외부 목적지로의 인터넷 접속, 검증된 AI Identity와 명시적인 권한을 사용하는 AI Access를 제공합니다.
-  </Card>
-  <Card title="DataRelay Control" icon="sliders" href="https://control.datarelay.run/">
-    **One Stream → Many Routes → Many Destinations** 모델을 사용하는 기업용 데이터 제어 게이트웨이입니다. 데이터를 수집하고 Route별로 처리·보호한 뒤 정책과 거버넌스를 적용해 여러 Destination으로 전달합니다.
-  </Card>
-  <Card title="DataRelay Grant" icon="shield-check" href="https://grant.datarelay.run/">
-    **US 12,056,667 B1** 및 **KR 10-2567118 B1** 특허를 기반으로 준비 중인 승인 및 실행 제어 계층입니다. 요청된 작업과 실제 실행 사이에 명시적인 사람의 승인을 두는 것을 목표로 합니다.
-  </Card>
-  <Card title="DataRelay Reach" icon="globe" href="https://reach.datarelay.run/ko">
-    외부 AI Client가 MCP를 통해 승인된 웹 애플리케이션과 Guacamole 기반 Windows RDP GUI에 접근하고 원본 증적을 수집하는 범용 Gateway. 개발 프리뷰이며 Native API Plugin은 후속 단계입니다.
-  </Card>
-</CardGroup>
+제품별 실제 지원 범위와 릴리즈 상태는 각 제품 문서를 참조하세요. Reach는 개발 프리뷰이며 Grant는 출시 준비 중입니다. Grant의 특허 기반은 US 12,056,667 B1 및 KR 10-2567118 B1입니다.
 
 ## 계속 확장되는 제품 포털
 
