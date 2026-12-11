@@ -3,18 +3,94 @@ title: "DataRelay Labs Overview"
 description: "Central portal for DataRelay Labs projects and product documentation."
 ---
 
-<div className="dr-hero-kicker">DATARELAY LABS · INFRASTRUCTURE PRODUCT FAMILY</div>
-
-# DataRelay Labs
-
-**Independent products for secure connectivity, controlled data movement, AI application access, and human-approved automation.**
-
-DataRelay Labs brings together independent products for secure connectivity, data delivery, AI application access, and approval-controlled automation. Each product has its own runtime, documentation, releases, and clearly defined responsibility.
-
-<div className="dr-hero-actions">
-  <a className="dr-button dr-button-primary" href="/projects">Explore products</a>
-  <a className="dr-button dr-button-secondary" href="/choose-project">Choose by problem</a>
+<div className="dr-showcase">
+  <div className="dr-hero-kicker">DATARELAY LABS / PRODUCT FAMILY</div>
+  <div className="dr-intro">Give people and AI a path to the systems they need.</div>
+  <p className="dr-lede">Connect restricted networks. Work with real applications. Deliver data. Put human decisions before consequential execution. Four independent products, designed around different responsibilities.</p>
+  <div className="dr-actions"><a className="dr-action dr-action-primary" href="/projects">Explore products</a><a className="dr-action" href="/choose-project">Find your workflow</a></div>
+  <div className="dr-visual"><img src="/images/showcase/workflow-en.svg" alt="Illustrated product access paths" width="1000" height="404" /></div>
+  <p className="dr-caption">Concept illustration, not a live screenshot or execution result. Motion stops after a few seconds.</p>
 </div>
+
+## See the difference in a real workflow
+
+Select a tab to see an example request, access path and expected outcome.
+
+<div className="dr-showcase">
+<Tabs>
+<Tab title="Connect a host">
+  <div className="dr-session">
+    <div className="dr-session-label">Illustrative session · not a live execution</div>
+    <div className="dr-request"><p>Check the status of an authorized branch server.</p></div>
+    <div className="dr-preview">
+      <div className="dr-preview-bar"><span className="dr-window-dots">● ● ●</span><span>Managed hosts</span><span className="dr-preview-tag">DEMO</span></div>
+      <div className="dr-preview-body">
+        <div className="dr-preview-main"><div className="dr-preview-line">branch-server / authorized target</div><div className="dr-preview-line dr-preview-secondary">CPU · memory · process overview</div></div>
+        <div className="dr-preview-meta"><span>System state</span><strong>Access</strong><span>Link policy + OS permissions</span></div>
+      </div>
+    </div>
+    <div className="dr-stage-grid">
+      <div className="dr-stage"><strong>01</strong><span>Choose a managed host</span></div>
+      <div className="dr-stage"><strong>02</strong><span>Verify Link access policy</span></div>
+      <div className="dr-stage"><strong>03</strong><span>Read system information</span></div>
+    </div>
+    <div className="dr-result"><p>Expected: a scoped operational status response, subject to target permissions.</p></div>
+  </div>
+
+  [Explore this workflow](https://link.datarelay.run/use-cases/ai-readonly)
+</Tab>
+<Tab title="Investigate an application">
+  <div className="dr-session">
+    <div className="dr-session-label">Illustrative session · not a live execution</div>
+    <div className="dr-request"><p>Review a security case and collect original evidence.</p></div>
+    <div className="dr-preview">
+      <div className="dr-preview-bar"><span className="dr-window-dots">● ● ●</span><span>Application evidence</span><span className="dr-preview-tag">DEMO</span></div>
+      <div className="dr-preview-body">
+        <div className="dr-preview-main"><div className="dr-preview-line">Browser / case detail</div><div className="dr-preview-line dr-preview-secondary">Original PNG + source context</div></div>
+        <div className="dr-preview-meta"><span>Artifact</span><strong>Analysis</strong><span>External AI</span></div>
+      </div>
+    </div>
+    <div className="dr-stage-grid">
+      <div className="dr-stage"><strong>01</strong><span>Connect to Reach</span></div>
+      <div className="dr-stage"><strong>02</strong><span>Observe the authorized UI</span></div>
+      <div className="dr-stage"><strong>03</strong><span>Capture original evidence</span></div>
+    </div>
+    <div className="dr-result"><p>Expected: evidence and context for an AI-authored report. Reach is a development preview.</p></div>
+  </div>
+
+  [Explore this workflow](https://reach.datarelay.run/browser)
+</Tab>
+<Tab title="Move data / approve">
+  <div className="dr-session">
+    <div className="dr-session-label">Illustrative session · not a live execution</div>
+    <div className="dr-request"><p>Route incoming events or require approval before an action.</p></div>
+    <div className="dr-preview">
+      <div className="dr-preview-bar"><span className="dr-window-dots">● ● ●</span><span>Independent products</span><span className="dr-preview-tag">DEMO</span></div>
+      <div className="dr-preview-body">
+        <div className="dr-preview-main"><div className="dr-preview-line">Control: event stream → routes</div><div className="dr-preview-line dr-preview-secondary">Request → human decision</div></div>
+        <div className="dr-preview-meta"><span>Grant</span><strong>Dependency</strong><span>None required</span></div>
+      </div>
+    </div>
+    <div className="dr-stage-grid">
+      <div className="dr-stage"><strong>01</strong><span>Choose Control or Grant</span></div>
+      <div className="dr-stage"><strong>02</strong><span>Configure the relevant policy</span></div>
+      <div className="dr-stage"><strong>03</strong><span>Deliver or request a decision</span></div>
+    </div>
+    <div className="dr-result"><p>Independent product roles; Grant is coming soon. No integration is implied.</p></div>
+  </div>
+
+  [Explore this workflow](/project-map)
+</Tab>
+</Tabs>
+</div>
+
+## How it works
+
+<Steps>
+<Step title="Connect">Link handles network and managed-host access.</Step>
+<Step title="Interact">Reach targets application interfaces and GUI workflows.</Step>
+<Step title="Deliver or decide">Control handles data; Grant targets human approval.</Step>
+</Steps>
 
 <div className="dr-family-strip" aria-label="DataRelay product family">
   <span className="dr-family-current">DataRelay</span>
@@ -51,7 +127,7 @@ DataRelay Labs brings together independent products for secure connectivity, dat
 
 ## Current products
 
-<CardGroup cols={3}>
+<CardGroup cols={2}>
   <Card title="DataRelay Link" icon="link" href="https://link.datarelay.run/">
     Lightweight secure connectivity for isolated and restricted networks: Remote Access to approved internal Remote Services, Internet Access to approved external destinations, and AI Access for authenticated AI identities with explicit permissions.
   </Card>
@@ -84,3 +160,11 @@ The products run independently, but they follow the same engineering process.
 </CardGroup>
 
 The handbook explains how to use the system. The `datarelay-labs/engineering-system` repository contains the rules that projects and AI agents actually follow.
+
+
+## Choose with confidence
+
+<AccordionGroup>
+  <Accordion title="How do Link and Reach differ?">Link provides connectivity and authorized managed-host operations; Reach focuses on application interfaces, GUI interactions and evidence.</Accordion>
+  <Accordion title="Do I need all the products?">Each product has an independent runtime and deployment lifecycle. The family is not a bundled platform or a required runtime dependency.</Accordion>
+</AccordionGroup>
