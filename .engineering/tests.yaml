@@ -23,3 +23,20 @@ scenarios:
     invariants:
       - "repository diff has no whitespace errors"
     release_gate: true
+
+  - id: DOCS-SHOWCASE-001
+    name: Bilingual product showcase structure and animation accessibility
+    level: static
+    domains:
+      - core
+    triggers:
+      - pr
+      - preflight
+      - release
+      - affected
+    platforms:
+      - linux
+    command: "python3 tests/check_showcase.py"
+    invariants:
+      - Local assets and links resolve, bilingual interactive examples are present, and animations respect reduced motion
+    release_gate: true

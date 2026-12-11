@@ -3,18 +3,94 @@ title: "DataRelay Labs 개요"
 description: "DataRelay Labs 프로젝트와 제품 문서의 통합 포털입니다."
 ---
 
-<div className="dr-hero-kicker">DATARELAY LABS · INFRASTRUCTURE PRODUCT FAMILY</div>
-
-# DataRelay Labs
-
-**안전한 연결, 통제된 데이터 이동, AI 애플리케이션 접근, 사람의 승인을 거치는 자동화를 위한 독립 제품을 만듭니다.**
-
-DataRelay Labs는 연결, 데이터 전달, AI 애플리케이션 접근, 실행 승인 문제를 해결하는 독립 제품들을 한곳에서 소개합니다. 각 제품은 실행 환경, 문서, 릴리스와 책임 범위를 따로 관리합니다.
-
-<div className="dr-hero-actions">
-  <a className="dr-button dr-button-primary" href="/ko/projects">제품 보기</a>
-  <a className="dr-button dr-button-secondary" href="/ko/choose-project">문제별 제품 찾기</a>
+<div className="dr-showcase">
+  <div className="dr-hero-kicker">DATARELAY LABS / 제품군</div>
+  <div className="dr-intro">사람과 AI가 필요한 시스템에 접근할 수 있도록.</div>
+  <p className="dr-lede">제한망 연결, 실제 애플리케이션 업무, 데이터 전달, 중요 작업의 사람 승인. 서로 다른 역할을 담당하는 네 가지 독립 제품입니다.</p>
+  <div className="dr-actions"><a className="dr-action dr-action-primary" href="/ko/projects">제품 비교</a><a className="dr-action" href="/ko/choose-project">문제별 선택</a></div>
+  <div className="dr-visual"><img src="/images/showcase/workflow-ko.svg" alt="제품의 주요 접근 경로 개념도" width="1000" height="404" /></div>
+  <p className="dr-caption">개념도 · 실제 제품 화면이나 실행 결과가 아닙니다. 애니메이션은 몇 초 후 멈춥니다.</p>
 </div>
+
+## 업무 사례로 알아보는 제품별 차이
+
+탭을 선택하면 대표 요청, 접근 경로, 예상 결과를 확인할 수 있습니다.
+
+<div className="dr-showcase">
+<Tabs>
+<Tab title="호스트 연결">
+  <div className="dr-session">
+    <div className="dr-session-label">사용 예시 · 시뮬레이션</div>
+    <div className="dr-request"><p>승인된 지점 서버의 상태를 확인해줘.</p></div>
+    <div className="dr-preview">
+      <div className="dr-preview-bar"><span className="dr-window-dots">● ● ●</span><span>Managed Host</span><span className="dr-preview-tag">개념</span></div>
+      <div className="dr-preview-body">
+        <div className="dr-preview-main"><div className="dr-preview-line">지점 서버 / 승인 대상</div><div className="dr-preview-line dr-preview-secondary">CPU · 메모리 · 프로세스</div></div>
+        <div className="dr-preview-meta"><span>시스템 상태</span><strong>접근</strong><span>Link 정책 + OS 권한</span></div>
+      </div>
+    </div>
+    <div className="dr-stage-grid">
+      <div className="dr-stage"><strong>01</strong><span>Managed Host 선택</span></div>
+      <div className="dr-stage"><strong>02</strong><span>Link 접근 정책 확인</span></div>
+      <div className="dr-stage"><strong>03</strong><span>시스템 정보 조회</span></div>
+    </div>
+    <div className="dr-result"><p>예상 결과: 대상 권한 범위 내 운영 상태 정보.</p></div>
+  </div>
+
+  [자세히 보기](https://link.datarelay.run/ko/use-cases/ai-readonly)
+</Tab>
+<Tab title="애플리케이션 조사">
+  <div className="dr-session">
+    <div className="dr-session-label">사용 예시 · 시뮬레이션</div>
+    <div className="dr-request"><p>보안 케이스를 확인하고 원본 증적을 수집해줘.</p></div>
+    <div className="dr-preview">
+      <div className="dr-preview-bar"><span className="dr-window-dots">● ● ●</span><span>애플리케이션 증적</span><span className="dr-preview-tag">개념</span></div>
+      <div className="dr-preview-body">
+        <div className="dr-preview-main"><div className="dr-preview-line">Browser / Case 상세</div><div className="dr-preview-line dr-preview-secondary">원본 PNG + 출처</div></div>
+        <div className="dr-preview-meta"><span>Artifact</span><strong>분석</strong><span>외부 AI</span></div>
+      </div>
+    </div>
+    <div className="dr-stage-grid">
+      <div className="dr-stage"><strong>01</strong><span>Reach 연결</span></div>
+      <div className="dr-stage"><strong>02</strong><span>승인된 UI 관찰</span></div>
+      <div className="dr-stage"><strong>03</strong><span>원본 증적 캡처</span></div>
+    </div>
+    <div className="dr-result"><p>예상 결과: AI 보고서를 위한 증적과 맥락. Reach는 개발 프리뷰입니다.</p></div>
+  </div>
+
+  [자세히 보기](https://reach.datarelay.run/ko/browser)
+</Tab>
+<Tab title="데이터 / 승인">
+  <div className="dr-session">
+    <div className="dr-session-label">사용 예시 · 시뮬레이션</div>
+    <div className="dr-request"><p>이벤트를 전달하거나 작업 전에 승인받고 싶어.</p></div>
+    <div className="dr-preview">
+      <div className="dr-preview-bar"><span className="dr-window-dots">● ● ●</span><span>독립 제품</span><span className="dr-preview-tag">개념</span></div>
+      <div className="dr-preview-body">
+        <div className="dr-preview-main"><div className="dr-preview-line">Control: 이벤트 → Route</div><div className="dr-preview-line dr-preview-secondary">요청 → 사람 결정</div></div>
+        <div className="dr-preview-meta"><span>Grant</span><strong>의존성</strong><span>필수 의존성 없음</span></div>
+      </div>
+    </div>
+    <div className="dr-stage-grid">
+      <div className="dr-stage"><strong>01</strong><span>Control 또는 Grant 선택</span></div>
+      <div className="dr-stage"><strong>02</strong><span>관련 정책 구성</span></div>
+      <div className="dr-stage"><strong>03</strong><span>데이터 전달 또는 결정 요청</span></div>
+    </div>
+    <div className="dr-result"><p>독립적인 제품 역할이며 Grant는 준비 중입니다. 통합 완료를 의미하지 않습니다.</p></div>
+  </div>
+
+  [자세히 보기](/ko/project-map)
+</Tab>
+</Tabs>
+</div>
+
+## 이렇게 사용합니다
+
+<Steps>
+<Step title="연결">Link는 네트워크와 관리 호스트 접근을 담당.</Step>
+<Step title="상호작용">Reach는 애플리케이션과 GUI 업무에 집중.</Step>
+<Step title="전달 또는 승인">Control은 데이터, Grant는 사람 승인에 집중.</Step>
+</Steps>
 
 <div className="dr-family-strip" aria-label="DataRelay 제품군">
   <span className="dr-family-current">DataRelay</span>
@@ -51,7 +127,7 @@ DataRelay Labs는 연결, 데이터 전달, AI 애플리케이션 접근, 실행
 
 ## 현재 제품
 
-<CardGroup cols={3}>
+<CardGroup cols={2}>
   <Card title="DataRelay Link" icon="link" href="https://link.datarelay.run/">
     폐쇄망·제한망을 위한 경량 보안 연결 제품입니다. 승인된 내부 Remote Service로의 원격 접속, 승인된 외부 목적지로의 인터넷 접속, 검증된 AI Identity와 명시적인 권한을 사용하는 AI Access를 제공합니다.
   </Card>
@@ -84,3 +160,11 @@ DataRelay Labs는 연결, 데이터 전달, AI 애플리케이션 접근, 실행
 </CardGroup>
 
 `engineering.datarelay.run`은 사람이 읽는 사용 설명서이고, 실제 규칙은 `datarelay-labs/engineering-system` 저장소에 있습니다.
+
+
+## 제품 선택 기준
+
+<AccordionGroup>
+  <Accordion title="Link와 Reach는 무엇이 다른가요?">Link는 연결과 관리 호스트의 시스템 작업, Reach는 애플리케이션 화면 및 GUI 상호작용과 증적에 집중합니다.</Accordion>
+  <Accordion title="제품을 모두 설치해야 하나요?">각 제품은 독립적으로 배포·운영합니다. 현재 통합 플랫폼이나 필수 런타임 의존성을 의미하지 않습니다.</Accordion>
+</AccordionGroup>
