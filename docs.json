@@ -2,7 +2,7 @@
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
   "name": "DataRelay Labs",
-  "description": "A central portal for DataRelay Labs products, product documentation, and practical source-available engineering.",
+  "description": "A central portal for independent DataRelay Labs products, documentation, and engineering.",
   "colors": {
     "primary": "#C2410C",
     "light": "#FB923C",
@@ -25,6 +25,10 @@
       {
         "label": "Grant",
         "href": "https://grant.datarelay.run/"
+      },
+      {
+        "label": "Reach",
+        "href": "https://reach.datarelay.run/"
       },
       {
         "label": "Engineering",

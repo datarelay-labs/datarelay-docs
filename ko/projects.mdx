@@ -25,18 +25,21 @@ DataRelay Labs 제품들은 몇 가지 공통 원칙을 공유하지만 서로 �
 
     중요한 작업이 명시적인 사람의 결정 없이 실행되어서는 안 되는 경우 사용합니다. 현재 Coming Soon 단계이며 US 12,056,667 B1 및 KR 10-2567118 B1 특허를 기반으로 제품을 정의하고 있습니다.
   </Card>
+  <Card title="DataRelay Reach" icon="globe" href="https://reach.datarelay.run/ko">
+    외부 AI Client가 MCP를 통해 승인된 웹 애플리케이션과 Guacamole 기반 Windows RDP GUI에 접근하고 원본 증적을 수집하는 범용 Gateway. 개발 프리뷰이며 Native API Plugin은 후속 단계입니다.
+  </Card>
 </CardGroup>
 
 ## 제품 비교
 
-| | DataRelay Link | DataRelay Control | DataRelay Grant |
-| --- | --- | --- | --- |
-| 주요 문제 | Network / AI Connectivity 제어 | Enterprise Data Integration / Delivery | Human Approval / Execution Gating |
-| 이동 대상 | Connection 및 승인된 AI Operation | Application Data / Event | 승인 요청, 승인 결정, 통제된 실행 신호 |
-| 대표 흐름 | 외부 → Remote Service, Managed Host → 승인된 Internet Destination, AI Identity → 승인된 Target/Permission | Source → Stream → Routes → Destinations | 요청 → 사람의 승인 → 통제된 실행 |
-| 핵심 제어 | 어떤 Source/Destination/Service/Identity/Permission이 연결 가능한가 | 어떤 Record/Field를 어디로 어떤 형태로 전달하는가 | 요청된 작업이 사람의 명시적 승인 후 실행 가능한가 |
-| 대표 연동 | Network 및 AI Access 경로 | Enterprise Data Flow Pipeline | 승인 Gate가 필요한 Link, Control 또는 외부 시스템 |
-| 제품 의존성 | 없음 | 없음 | 없음. 선택적인 공통 승인 계층으로 연동 예정 |
+| | DataRelay Link | DataRelay Control | DataRelay Grant | DataRelay Reach |
+| --- | --- | --- | --- | --- |
+| 주요 문제 | Network / AI Connectivity 제어 | Enterprise Data Integration / Delivery | Human Approval / Execution Gating | AI 애플리케이션 접근 |
+| 이동 대상 | Connection 및 승인된 AI Operation | Application Data / Event | 승인 요청, 승인 결정, 통제된 실행 신호 | 화면 관찰, GUI 동작, 원본 증적 |
+| 대표 흐름 | 외부 → Remote Service, Managed Host → 승인된 Internet Destination, AI Identity → 승인된 Target/Permission | Source → Stream → Routes → Destinations | 요청 → 사람의 승인 → 통제된 실행 | AI Client → MCP → Web / RDP |
+| 핵심 제어 | 어떤 Source/Destination/Service/Identity/Permission이 연결 가능한가 | 어떤 Record/Field를 어디로 어떤 형태로 전달하는가 | 요청된 작업이 사람의 명시적 승인 후 실행 가능한가 | Native 인증·세션과 대상 RBAC |
+| 대표 연동 | Network 및 AI Access 경로 | Enterprise Data Flow Pipeline | 승인 Gate가 필요한 Link, Control 또는 외부 시스템 | Web / Guacamole, 선택적 API |
+| 제품 의존성 | 없음 | 없음 | 없음. 선택적인 공통 승인 계층으로 연동 예정 | Core 독립, Plugin 후속 |
 
 ## 전용 제품 사이트 및 저장소
 
@@ -51,6 +54,10 @@ DataRelay Labs 제품들은 몇 가지 공통 원칙을 공유하지만 서로 �
 
   <Card title="DataRelay Grant 문서" icon="arrow-up-right-from-square" href="https://grant.datarelay.run/">
     Coming Soon 제품 정의, 특허 기반 기술, 승인 절차와 향후 연동 역할을 확인합니다.
+  </Card>
+  <Card title="DataRelay Reach" icon="arrow-up-right-from-square" href="https://reach.datarelay.run/ko">
+    외부 AI Client가 MCP를 통해 승인된 웹 애플리케이션과 Guacamole 기반 Windows RDP GUI에 접근하고 원본 증적을 수집하는 범용 Gateway. 개발 프리뷰이며 Native API Plugin은 후속 단계입니다.
+    [GitHub](https://github.com/datarelay-labs/datarelay-reach)
   </Card>
 </CardGroup>
 
