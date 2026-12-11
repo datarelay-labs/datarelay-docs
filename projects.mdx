@@ -7,7 +7,15 @@ description: "Browse current DataRelay Labs products and their dedicated documen
 
 DataRelay Labs products share a few design principles, but each one is independent and solves a different problem.
 
-<CardGroup cols={3}>
+## DataRelay portfolio — four layers
+
+Four independent products address four complementary responsibilities. Each maintains its own runtime, documentation, release and licensing policy.
+
+<img src="/images/portfolio/four-layers-en.svg" alt="Link: network and system; Reach: application; Control: data; Grant: human layer" width="1000" height="610" />
+
+The layers describe product responsibilities, not technical dependencies or implemented integrations.
+
+<CardGroup cols={2}>
   <Card title="DataRelay Link" icon="link" href="https://link.datarelay.run/">
     **Secure connectivity for private, isolated, and restricted networks.**
 
@@ -32,18 +40,19 @@ DataRelay Labs products share a few design principles, but each one is independe
 
 ## Product comparison
 
-| | DataRelay Link | DataRelay Control | DataRelay Grant | DataRelay Reach |
+| | DataRelay Link | DataRelay Reach | DataRelay Control | DataRelay Grant |
 | --- | --- | --- | --- | --- |
-| Primary problem | Controlled network / AI connectivity | Enterprise data integration and delivery | Human approval and execution gating | AI application access |
-| What moves | Connections and authorized operations | Application data / events | Approval requests, decisions, and controlled execution signals | GUI observations, actions, original evidence |
-| Typical flow | Outside → Remote Service; Managed Host → approved Internet; AI Identity → approved target permissions | Source → Stream → Routes → Destinations | Request → Human Approval → Controlled Execution | AI client → MCP → Web / RDP |
-| Main control | Which source, destination, service, identity, and permission may connect | Which records/fields go where and how they are processed | Whether a requested action may proceed after an explicit human decision | Native authentication, session and target RBAC |
-| Typical integration | Network and AI access paths | Enterprise data-flow pipelines | Link, Control, or external systems that need approval gates | Web / Guacamole, optional API |
-| Product dependency | None | None | None; planned as an optional shared approval layer | Independent Core; plugins follow |
+| Responsibility layer | Network & System | Application | Data | Human |
+| Primary problem | Controlled network / AI connectivity | AI application access | Enterprise data integration and delivery | Human approval and execution gating |
+| What moves | Connections and authorized operations | GUI observations, actions, original evidence | Application data / events | Approval requests, decisions, and controlled execution signals |
+| Typical flow | Outside → Remote Service; Managed Host → approved Internet; AI Identity → approved target permissions | AI client → MCP → Web / RDP | Source → Stream → Routes → Destinations | Request → Human Approval → Controlled Execution |
+| Main control | Which source, destination, service, identity, and permission may connect | Native authentication, session and target RBAC | Which records/fields go where and how they are processed | Whether a requested action may proceed after an explicit human decision |
+| Typical integration | Network and AI access paths | Web / Guacamole, optional API | Enterprise data-flow pipelines | Potential future integration with systems that need approval gates |
+| Product dependency | None | Independent Core; plugins follow | None | None; planned as an optional shared approval layer |
 
 ## Dedicated product sites and repositories
 
-<CardGroup cols={3}>
+<CardGroup cols={2}>
   <Card title="Open DataRelay Link" icon="arrow-up-right-from-square" href="https://link.datarelay.run/">
     Managed Hosts, Remote Services, Objects/Groups, Remote/Internet/AI Access, ConfigurationBundle, deployment, operations, security, and release status.
   </Card>

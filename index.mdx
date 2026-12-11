@@ -5,12 +5,33 @@ description: "Central portal for DataRelay Labs projects and product documentati
 
 <div className="dr-showcase">
   <div className="dr-hero-kicker">DATARELAY LABS / PRODUCT FAMILY</div>
-  <div className="dr-intro">Give people and AI a path to the systems they need.</div>
+  <div className="dr-intro">Four Layers. One Vision.</div>
   <p className="dr-lede">Connect restricted networks. Work with real applications. Deliver data. Put human decisions before consequential execution. Four independent products, designed around different responsibilities.</p>
   <div className="dr-actions"><a className="dr-action dr-action-primary" href="/projects">Explore products</a><a className="dr-action" href="/choose-project">Find your workflow</a></div>
-  <div className="dr-visual"><img src="/images/showcase/workflow-en.svg" alt="Illustrated product access paths" width="1000" height="404" /></div>
-  <p className="dr-caption">Concept illustration, not a live screenshot or execution result. Motion stops after a few seconds.</p>
+  <div className="dr-visual"><img src="/images/portfolio/four-layers-en.svg" alt="Link: network and system; Reach: application; Control: data; Grant: human layer" width="1000" height="610" /></div>
+  <p className="dr-caption">Four complementary product responsibilities, not a runtime dependency stack.</p>
 </div>
+
+## DataRelay portfolio — four layers
+
+Four independent products address four complementary responsibilities. Each maintains its own runtime, documentation, release and licensing policy.
+
+The layers describe product responsibilities, not technical dependencies or implemented integrations.
+
+<CardGroup cols={2}>
+  <Card title="DataRelay Link — Connect" icon="network-wired" href="https://link.datarelay.run/">
+    **Network & System Layer**. Connect configured services, control outbound access and grant AI specific host operations.
+  </Card>
+  <Card title="DataRelay Reach — Interact" icon="globe" href="https://reach.datarelay.run/">
+    **Application Layer**. Observe authorized web applications and collect original evidence. RDP qualification and optional native APIs remain development tracks. Development preview.
+  </Card>
+  <Card title="DataRelay Control — Control" icon="database" href="https://control.datarelay.run/">
+    **Data Layer**. Collect once, apply route-specific transformation, protection and policy, then deliver to one or many destinations.
+  </Card>
+  <Card title="DataRelay Grant — Decide" icon="user-check" href="https://grant.datarelay.run/">
+    **Human Layer**. Request an explicit human decision before an operation continues. Coming soon; integrations are planned, not shipped.
+  </Card>
+</CardGroup>
 
 ## See the difference in a real workflow
 
@@ -60,49 +81,73 @@ Select a tab to see an example request, access path and expected outcome.
 
   [Explore this workflow](https://reach.datarelay.run/browser)
 </Tab>
-<Tab title="Move data / approve">
+<Tab title="Control data">
   <div className="dr-session">
     <div className="dr-session-label">Illustrative session · not a live execution</div>
-    <div className="dr-request"><p>Route incoming events or require approval before an action.</p></div>
+    <div className="dr-request"><p>Deliver events to multiple destinations and apply destination-specific protection.</p></div>
     <div className="dr-preview">
-      <div className="dr-preview-bar"><span className="dr-window-dots">● ● ●</span><span>Independent products</span><span className="dr-preview-tag">DEMO</span></div>
+      <div className="dr-preview-bar"><span className="dr-window-dots">● ● ●</span><span>Data flow</span><span className="dr-preview-tag">DEMO</span></div>
       <div className="dr-preview-body">
-        <div className="dr-preview-main"><div className="dr-preview-line">Control: event stream → routes</div><div className="dr-preview-line dr-preview-secondary">Request → human decision</div></div>
-        <div className="dr-preview-meta"><span>Grant</span><strong>Dependency</strong><span>None required</span></div>
+        <div className="dr-preview-main"><div className="dr-preview-line">Source → Stream</div><div className="dr-preview-line dr-preview-secondary">Route-specific Transform / Protection</div></div>
+        <div className="dr-preview-meta"><span>Delivery results per destination</span><strong>Control</strong><span>Review delivery outcomes</span></div>
       </div>
     </div>
     <div className="dr-stage-grid">
-      <div className="dr-stage"><strong>01</strong><span>Choose Control or Grant</span></div>
-      <div className="dr-stage"><strong>02</strong><span>Configure the relevant policy</span></div>
-      <div className="dr-stage"><strong>03</strong><span>Deliver or request a decision</span></div>
+      <div className="dr-stage"><strong>01</strong><span>Configure the Stream</span></div>
+      <div className="dr-stage"><strong>02</strong><span>Apply Route policies</span></div>
+      <div className="dr-stage"><strong>03</strong><span>Review delivery outcomes</span></div>
     </div>
-    <div className="dr-result"><p>Independent product roles; Grant is coming soon. No integration is implied.</p></div>
+    <div className="dr-result"><p>Expected: destination-specific data delivery and records.</p></div>
   </div>
 
-  [Explore this workflow](/project-map)
+  [Explore this workflow](https://control.datarelay.run/use-cases/multi-destination)
+</Tab>
+<Tab title="Human approval">
+  <div className="dr-session">
+    <div className="dr-session-label">Illustrative session · not a live execution</div>
+    <div className="dr-request"><p>Ask the designated person before an important action runs.</p></div>
+    <div className="dr-preview">
+      <div className="dr-preview-bar"><span className="dr-window-dots">● ● ●</span><span>Approval request</span><span className="dr-preview-tag">DEMO</span></div>
+      <div className="dr-preview-body">
+        <div className="dr-preview-main"><div className="dr-preview-line">Request → Approver</div><div className="dr-preview-line dr-preview-secondary">Approve / Pending / Deny</div></div>
+        <div className="dr-preview-meta"><span>Execution condition</span><strong>Grant</strong><span>Continue only if approved</span></div>
+      </div>
+    </div>
+    <div className="dr-stage-grid">
+      <div className="dr-stage"><strong>01</strong><span>Create the request</span></div>
+      <div className="dr-stage"><strong>02</strong><span>Human decision</span></div>
+      <div className="dr-stage"><strong>03</strong><span>Continue only if approved</span></div>
+    </div>
+    <div className="dr-result"><p>Target result: a decision before execution. Coming soon; integrations are planned.</p></div>
+  </div>
+
+  [Explore this workflow](https://grant.datarelay.run/)
 </Tab>
 </Tabs>
 </div>
 
-## How it works
+## Four complementary roles
+
+Choose the role you need; these are not required sequential deployment steps.
 
 <Steps>
 <Step title="Connect">Link handles network and managed-host access.</Step>
 <Step title="Interact">Reach targets application interfaces and GUI workflows.</Step>
-<Step title="Deliver or decide">Control handles data; Grant targets human approval.</Step>
+<Step title="Control">Control processes, protects and delivers data.</Step>
+<Step title="Decide">Grant targets explicit human approval before execution.</Step>
 </Steps>
 
 <div className="dr-family-strip" aria-label="DataRelay product family">
   <span className="dr-family-current">DataRelay</span>
   <a href="https://link.datarelay.run/">Link</a>
+  <a href="https://reach.datarelay.run/">Reach</a>
   <a href="https://control.datarelay.run/">Control</a>
   <a href="https://grant.datarelay.run/">Grant</a>
-  <a href="https://reach.datarelay.run/">Reach</a>
   <a href="https://engineering.datarelay.run/">Engineering</a>
 </div>
 
 <Note>
-  Start with the problem you need to solve. DataRelay Link, DataRelay Control, DataRelay Grant, and DataRelay Reach are separate products. Grant can complement the other products as an approval layer, but none is required to use another.
+  Start with the problem you need to solve. DataRelay Link, DataRelay Control, DataRelay Grant, and DataRelay Reach are separate products. Grant is planned as an optional approval layer; no product requires another.
 </Note>
 
 ## Quick navigation
@@ -125,22 +170,9 @@ Select a tab to see an example request, access path and expected outcome.
   </Card>
 </CardGroup>
 
-## Current products
+## Product availability
 
-<CardGroup cols={2}>
-  <Card title="DataRelay Link" icon="link" href="https://link.datarelay.run/">
-    Lightweight secure connectivity for isolated and restricted networks: Remote Access to approved internal Remote Services, Internet Access to approved external destinations, and AI Access for authenticated AI identities with explicit permissions.
-  </Card>
-  <Card title="DataRelay Control" icon="sliders" href="https://control.datarelay.run/">
-    Enterprise data control using a **One Stream → Many Routes → Many Destinations** model for collection, route-specific processing, governance, protection, and delivery.
-  </Card>
-  <Card title="DataRelay Grant" icon="shield-check" href="https://grant.datarelay.run/">
-    Coming-soon approval product based on **US 12,056,667 B1** and **KR 10-2567118 B1**. It places an explicit human decision between a requested action and its execution.
-  </Card>
-  <Card title="DataRelay Reach" icon="globe" href="https://reach.datarelay.run/">
-    Universal AI Application Access Gateway for authorized web applications, Windows RDP via Guacamole and original evidence through MCP. Development preview; optional native API plugins follow the standalone platform gate.
-  </Card>
-</CardGroup>
+Consult each product site for current support and release scope. Reach is a development preview. Grant is coming soon, based on US 12,056,667 B1 and KR 10-2567118 B1.
 
 ## Built to grow as a product family
 
