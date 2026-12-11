@@ -29,6 +29,7 @@ flowchart TD
     EXE[Controlled execution]
 
     P --> L
+    P --> REACH[DataRelay Reach\nWeb / RDP / GUI / API]
     P --> C
     P --> G
     P --> E
@@ -46,6 +47,7 @@ flowchart TD
     E -. engineering lifecycle .-> L
     E -. engineering lifecycle .-> C
     E -. engineering lifecycle .-> G
+    E -. engineering lifecycle .-> REACH
 ```
 
 This is a **family of independent products, not one bundled platform**. The portal helps users find the right product; using one product does not require the others.
@@ -58,6 +60,7 @@ DataRelay Grant has a different role from Link and Control: it provides an **opt
 | --- | --- | --- |
 | **DataRelay Link** | Secure connectivity for isolated/restricted networks through Remote Access, Internet Access, and AI Access | [link.datarelay.run](https://link.datarelay.run/) |
 | **DataRelay Control** | Enterprise data collection, route processing, governance, protection, and multi-destination delivery | [control.datarelay.run](https://control.datarelay.run/) |
+| **DataRelay Reach** | AI application access and original evidence (development preview) | [reach.datarelay.run](https://reach.datarelay.run/) |
 | **DataRelay Grant** | Coming-soon human approval and execution-control layer based on US 12,056,667 B1 and KR 10-2567118 B1 | [grant.datarelay.run](https://grant.datarelay.run/) |
 
 ## Shared engineering foundation
@@ -102,3 +105,5 @@ The Engineering System is **not another product runtime** and does not create a 
     Select a product based on the problem you need to solve.
   </Card>
 </CardGroup>
+
+Reach addresses application-interface access while Link addresses connectivity and managed-host access. Integration is a long-term direction, not a current dependency.
